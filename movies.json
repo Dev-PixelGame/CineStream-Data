@@ -1,0 +1,41 @@
+{
+  "categories": ["Semua", "Animasi", "Sci-Fi", "Aksi", "Dokumenter"],
+  "movies": [
+    {
+      "id": "1",
+      "title": "Tears of Steel",
+      "genre": "Sci-Fi",
+      "year": 2012,
+      "rating": "★ 8.4",
+      "quality": "1080p HD",
+      "duration": "12m",
+      "posterUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/images/TearsOfSteel.jpg",
+      "videoUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+      "description": "Sekelompok ilmuwan dan pejuang di masa depan berkumpul di Amsterdam untuk menyelamatkan Bumi dari ancaman robot raksasa."
+    },
+    {
+      "id": "2",
+      "title": "Sintel",
+      "genre": "Animasi",
+      "year": 2010,
+      "rating": "★ 8.7",
+      "quality": "1080p HD",
+      "duration": "15m",
+      "posterUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/images/Sintel.jpg",
+      "videoUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4",
+      "description": "Seorang gadis pengembara melakukan perjalanan berbahaya melintasi pegunungan demi menemukan kembali naga kecil yang pernah ia rawat."
+    },
+    {
+      "id": "3",
+      "title": "Big Buck Bunny",
+      "genre": "Animasi",
+      "year": 2008,
+      "rating": "★ 8.1",
+      "quality": "1080p HD",
+      "duration": "10m",
+      "posterUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/images/BigBuckBunny.jpg",
+      "videoUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+      "description": "Kelinci raksasa berhati lembut memutuskan memberi pelajaran cerdik kepada tiga hewan pengerat jahil di hutan."
+    }
+  ]
+}
